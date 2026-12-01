@@ -576,7 +576,6 @@ cases_body = f"""<main id="main">
   <div class="wrap">
     <h2 id="liste-title" class="sr-only">Les six missions</h2>
     {cases_grid()}
-    <p class="note">Les cas CAP Bascule sont présentés de façon anonymisée. <span class="todo">Cas anonymisés CAP Bascule à ajouter</span></p>
   </div>
 </section>
 
