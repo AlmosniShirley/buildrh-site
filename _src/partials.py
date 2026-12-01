@@ -3,7 +3,7 @@ FONTS = "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..1
 
 NAV = [
     ("index", "/", "Accueil", ""),
-    ("build-rh", "/build-rh.html", "RPO Impact", ""),
+    ("build-rh", "/build-rh.html", "La méthode", ""),
     ("cap-bascule", "/cap-bascule.html", "CAP Bascule", "nav-cap"),
     ("cas-clients", "/cas-clients.html", "Cas clients", ""),
     ("a-propos", "/a-propos.html", "À propos", ""),
@@ -33,7 +33,7 @@ def head(title, desc, path, jsonld="", noindex=False):
 <meta property="og:image" content="{SITE}/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="BUILD RH : sécuriser les moments où une équipe tech gagne ou perd de la vitesse. RPO Impact et CAP Bascule.">
+<meta property="og:image:alt" content="BUILD RH : sécuriser les moments où une équipe gagne ou perd de la vitesse. Stratégie des talents, recrutement et CAP Bascule.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="author" content="Shirley Almosni Chiche">
 <meta name="google-site-verification" content="nvf2lEdFUN5xLHKZI7ZcgeKEf2Aeo15o3mJqzMciFgk">
@@ -74,7 +74,7 @@ def header(current):
 </header>
 <div class="mobile-menu" id="mobile-menu" hidden>
   <div class="paths">
-    <a class="path build" href="/contact.html?besoin=recrutement"><span class="tag tag-build">RPO Impact</span><strong>Recruter sans ralentir</strong></a>
+    <a class="path build" href="/contact.html?besoin=recrutement"><span class="tag tag-build">BUILD RH</span><strong>Recruter sans ralentir</strong></a>
     <a class="path cap" href="/contact.html?besoin=situation"><span class="tag tag-cap">CAP Bascule</span><strong>Gérer une situation sensible</strong></a>
   </div>
   <nav aria-label="Navigation mobile">
@@ -91,16 +91,15 @@ FOOTER = """<footer class="site-footer">
     <div class="footer-grid">
       <div>
         <a class="brand" href="/" aria-label="BUILD RH, accueil"><img class="logo-img logo-light" src="/assets/logo/buildrh-logo-couleur.svg" alt="BUILD RH" width="142" height="44"><img class="logo-img logo-dark" src="/assets/logo/buildrh-logo-blanc.svg" alt="" aria-hidden="true" width="142" height="44"></a>
-        <p class="tagline">Sécuriser les moments où une équipe tech gagne ou perd de la vitesse.</p>
+        <p class="tagline">Sécuriser les moments où une équipe gagne ou perd de la vitesse.</p>
         <p class="tagline"><a href="https://aiforgood.page/" rel="noopener"><strong>IA FOR GOOD</strong> : agents IA et ressources sur l'IA au travail et le neuroatypisme <span aria-hidden="true">↗</span></a></p>
       </div>
       <div>
         <h2>BUILD RH</h2>
         <ul>
-          <li><a href="/build-rh.html">Recrutement tech</a></li>
-          <li><a href="/build-rh.html">Le RPO Impact</a></li>
-          <li><a href="/build-rh.html#dimensions">Immersion · Delivery · Build · Ancrage</a></li>
-          <li><a href="/build-rh.html#forfait">Le forfait</a></li>
+          <li><a href="/#strategie-talents">Stratégie des talents</a></li>
+          <li><a href="/build-rh.html">La méthode</a></li>
+          <li><a href="/build-rh.html#methode-detail">De la stratégie au recrutement</a></li>
           <li><a href="/cas-clients.html">Cas clients</a></li>
         </ul>
       </div>
@@ -167,7 +166,7 @@ def contact_form(fid):
       <div class="choices">
         <label class="choice build">
           <input type="radio" name="parcours" value="recrutement" aria-describedby="{fid}-parcours-err">
-          <span class="box"><strong>J'ai un besoin de recrutement ou de structuration</strong><span>BUILD RH · un ou plusieurs postes, un process à construire ou à auditer</span></span>
+          <span class="box"><strong>J'ai un besoin de recrutement, de structuration ou de stratégie des talents</strong><span>BUILD RH · rôles critiques, un ou plusieurs postes, un process à construire ou à auditer</span></span>
         </label>
         <label class="choice cap">
           <input type="radio" name="parcours" value="situation" aria-describedby="{fid}-parcours-err">
@@ -208,8 +207,9 @@ def contact_form(fid):
         <select id="{fid}-besoin" name="besoin" required aria-describedby="{fid}-besoin-err">
           <option value="">Choisir…</option>
           <optgroup label="Recrutement et structuration · BUILD RH" data-parcours="recrutement">
+            <option>Clarifier des rôles critiques ou faire un diagnostic talents</option>
             <option>Recruter un ou plusieurs profils tech</option>
-            <option>Mettre en place un RPO Impact</option>
+            <option>Être accompagné de la stratégie jusqu'au recrutement</option>
             <option>Structurer, améliorer ou auditer le process de recrutement</option>
             <option>Je ne sais pas encore</option>
           </optgroup>

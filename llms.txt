@@ -1,19 +1,19 @@
 # BUILD RH
 
-> BUILD RH sécurise les moments où une équipe tech gagne ou perd de la vitesse. Fondé par Shirley Almosni Chiche, recruteuse tech depuis 15 ans, BUILD RH aide les startups, scale-ups et entreprises tech à recruter les bons profils (RPO Impact) et à traiter les situations professionnelles sensibles (CAP Bascule). Basé à Paris, en français.
+> BUILD RH sécurise les moments où une équipe gagne ou perd de la vitesse. Fondé par Shirley Almosni Chiche, consultante en stratégie des talents et transformation du travail (15 ans en recrutement et conseil RH, dont 8 ans en indépendante), BUILD RH aide les dirigeants, DRH et managers à transformer leurs enjeux de croissance, d'organisation et de performance en décisions talent concrètes : clarifier les rôles critiques, objectiver les décisions (critères partagés, scorecards, calibration), accompagner les managers, recruter les bons profils (méthode de la stratégie au recrutement) et traiter les situations professionnelles sensibles (CAP Bascule). Point d'entrée : un diagnostic talents (rôles critiques, talent review, points de friction, feuille de route à 90 jours). Basé à Paris, en français.
 
 ## Offres
 
-- [RPO Impact](https://build-rh.io/build-rh.html) : un dispositif de recrutement en immersion, orienté résultats et conçu pour laisser une capacité durable. Quatre dimensions : Immersion (comprendre le contexte, la culture, les rôles et les blocages), Delivery (sourcing, chasse, qualification, entretiens, closing, avec un sourcing augmenté par l'IA et des décisions humaines), Build (scorecards de poste et de candidature, critères de décision, rituels, suivi du pipeline) et Ancrage (transmission des outils et des pratiques, autonomie des managers, bilan d'impact). Un forfait global construit autour des objectifs : un socle, une part par recrutement signé et une part liée aux impacts et à l'ancrage. Le RPO Impact ne facture pas des jours de recrutement.
+- [La méthode BUILD RH : de la stratégie au recrutement](https://build-rh.io/build-rh.html) : une méthode en cinq temps. Stratégie (partir de ce que l'organisation doit réussir : priorités, organisation, culture, blocages), Capacités (rôles et compétences critiques, talent review, feuille de route à 90 jours), Rôles (scorecards, critères de décision partagés, calibration), Recrutement (sourcing et chasse augmentés par l'IA, entretiens structurés, closing, décisions humaines) et Ancrage (prise de poste, suivi des décisions, autonomie des managers). Point d'entrée possible : le diagnostic talents.
 - [CAP Bascule](https://build-rh.io/cap-bascule.html) : accompagnement externe et confidentiel quand une relation de travail ne tient plus comme prévu. Co-porté par Shirley Almosni Chiche et Coralie Nohel. L'entreprise finance, la personne est accompagnée. Quatre temps : Cadrer, Éclairer, Décider, Traverser. Trois parcours : CAP Clarifier (7 à 10 jours), CAP Traverser et CAP Rebond (3 à 6 semaines). Ce n'est ni une thérapie, ni un conseil juridique, ni un dispositif de surveillance. Site dédié : https://almosnishirley.github.io/capbascule/
 
 ## Cas clients
 
-- [Cas clients](https://build-rh.io/cas-clients.html) : Sunday (18 recrutements en 3 mois, mission RPO), Pix (21 recrutements, passage à 9 millions d'utilisateurs), DeepReach (20 recrutements en moins d'un an, équipe tech créée from scratch), Elax Énergie (3 recrutements en 2 mois et un audit), Ilek (6 recrutements seniors), Moments Lab (3 recrutements).
+- [Cas clients](https://build-rh.io/cas-clients.html) : Sunday (18 recrutements et 176 entretiens en 3 mois, mission RPO), Pix (21 recrutements, passage à 9 millions d'utilisateurs), DeepReach (20 recrutements en moins d'un an, équipe tech créée from scratch), Elax Énergie (3 recrutements en 2 mois et un audit), Ilek (6 recrutements seniors), Moments Lab (3 recrutements).
 
 ## À propos
 
-- [Shirley Almosni Chiche](https://build-rh.io/a-propos.html) : 15 ans de recrutement IT auprès de startups et scale-ups. Autrice de « Les joies du recruteur », « Startuffe Nation » et « The Pragmatic Recruiter ». Intervenante à BlendWebMix, Sunny Tech, Devoxx et à la Journée de la Tech. LinkedIn : https://www.linkedin.com/in/shirley-almosni-chiche/
+- [Shirley Almosni Chiche](https://build-rh.io/a-propos.html) : consultante en stratégie des talents et transformation du travail. 15 ans en recrutement et conseil RH : fondatrice de BUILD RH (depuis 2018), responsable recrutement et communication RH chez Carbon IT (2015-2018), consultante en recrutement IT chez Whymper & Associés puis Skillink (2011-2015). Autrice de « Les joies du recruteur », « Startuffe Nation » et « The Pragmatic Recruiter ». Intervenante à BlendWebMix, Sunny Tech, Devoxx et à la Journée de la Tech. LinkedIn : https://www.linkedin.com/in/shirley-almosni-chiche/
 - Coralie Nohel : co-fondatrice de CAP Bascule, expérience en recrutement IT et en ESN. LinkedIn : https://www.linkedin.com/in/coralienohel/
 
 ## Engagement et contenus
@@ -23,11 +23,11 @@
 
 ## Guides
 
-- [RPO : externaliser le recrutement tech sans perdre la main](https://build-rh.io/rpo-recrutement-tech.html) : définition du RPO, différences avec un cabinet et un recruteur interne, quand l'utiliser, le RPO Impact.
+- [RPO : externaliser le recrutement tech sans perdre la main](https://build-rh.io/rpo-recrutement-tech.html) : définition du RPO, différences avec un cabinet et un recruteur interne, quand l'utiliser, la méthode BUILD RH.
 - [Recruter des profils tech en startup et en scale-up](https://build-rh.io/recrutement-tech-startup.html) : ce qui bloque, la méthode (scorecards, sourcing, décision, transmission), profils recrutés, exemples.
 - [Recrutement inclusif et neurodiversité](https://build-rh.io/recrutement-inclusif-neurodiversite.html) : ce qui exclut sans le vouloir les profils neuroatypiques (TDAH, dyslexie, autisme) et les pratiques qui aident.
 
 ## Contact
 
-- [Formulaire de contact](https://build-rh.io/contact.html) : recrutement ou structuration (RPO Impact), ou situation professionnelle sensible (CAP Bascule).
+- [Formulaire de contact](https://build-rh.io/contact.html) : stratégie des talents, recrutement ou structuration (BUILD RH), ou situation professionnelle sensible (CAP Bascule).
 - E-mail : shirley.chiche@buildrh.co

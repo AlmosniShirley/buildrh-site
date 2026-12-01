@@ -1,6 +1,5 @@
 """Guides SEO : contenus de fond pour Google et les assistants IA.
 Règle : aucune statistique ni aucun cas inventé ; seuls les cas clients réels du site sont cités."""
-from blocks import SIGNATURE
 
 def faq(items):
     return '<div class="faq">\n' + "\n".join(
@@ -61,25 +60,25 @@ RPO = guide(
     <li>une équipe tech doit être construite, parfois from scratch.</li>
   </ul>"""),
         ("Le vrai enjeu : ce qui reste après la mission", """<p>Des recrutements réussis ne suffisent pas si, à la fin de la mission, le process, les outils et les réflexes repartent avec le prestataire. L'équipe doit pouvoir continuer à recruter seule, avec des critères de décision clairs et des managers autonomes.</p>
-  <p>C'est pour éviter cet écueil que BUILD RH a conçu le <a href="/build-rh.html">RPO Impact</a>.</p>"""),
-        ("Le RPO Impact : recruter maintenant, renforcer durablement", f"""<p><strong>{SIGNATURE}</strong> Il combine quatre dimensions&nbsp;:</p>
+  <p>C'est pour éviter cet écueil que BUILD RH part de la stratégie, et pas seulement de la fiche de poste.</p>"""),
+        ("De la stratégie au recrutement : la méthode BUILD RH", """<p>La méthode relie cinq temps&nbsp;:</p>
   <ul class="checklist">
-    <li><strong>Immersion</strong>&nbsp;: comprendre le contexte, la culture, les rôles et les blocages avant de chercher.</li>
-    <li><strong>Delivery</strong>&nbsp;: faire avancer les recrutements prioritaires dès le début, avec un sourcing augmenté par l'IA et des décisions humaines.</li>
-    <li><strong>Build</strong>&nbsp;: un process qui aide à décider&nbsp;: scorecards de poste et de candidature, critères observables, rituels de décision.</li>
-    <li><strong>Ancrage</strong>&nbsp;: transmettre les outils et les pratiques pour que l'équipe continue à recruter après la mission.</li>
+    <li><strong>Stratégie</strong>&nbsp;: partir de ce que l'organisation doit réussir, de ses priorités et de ses blocages.</li>
+    <li><strong>Capacités</strong>&nbsp;: identifier les rôles et les compétences critiques, et dans quel ordre les construire.</li>
+    <li><strong>Rôles</strong>&nbsp;: clarifier chaque rôle avant de chercher, avec des scorecards et des critères de décision partagés.</li>
+    <li><strong>Recrutement</strong>&nbsp;: faire entrer les bonnes personnes, avec un sourcing augmenté par l'IA et des décisions humaines.</li>
+    <li><strong>Ancrage</strong>&nbsp;: transmettre les outils et les pratiques pour que les managers restent autonomes.</li>
   </ul>
-  <p>Le forfait est global et construit autour des objectifs&nbsp;: <a href="/build-rh.html#forfait">un socle, une part par recrutement signé et une part liée aux impacts et à l'ancrage</a>. Chaque mission se termine par un bilan d'impact partagé.</p>"""),
+  <p><a class="link-arrow build" href="/build-rh.html">Découvrir la méthode</a></p>"""),
         ("Exemples de missions RPO", """<p>Chez <strong>Sunday</strong>, une mission RPO de 3 mois a permis 18 recrutements, dont 11 backend et fullstack seniors, un Head of Security et un Engineering Manager. Chez <strong>Pix</strong>, une mission RPO a accompagné le passage à 9 millions d'utilisateurs avec 21 recrutements&nbsp;: Product Owners, RSSI, DevOps et développeurs fullstack JS.</p>
   <p><a class="link-arrow build" href="/cas-clients.html">Voir tous les cas clients</a></p>"""),
     ],
     [
         ("Combien de temps dure un RPO ?", "La durée dépend du nombre de recrutements, de leur criticité et du niveau de structuration nécessaire. Elle est définie au démarrage. À titre d'exemple, la mission menée chez Sunday a duré 3 mois."),
         ("Le RPO remplace-t-il l'équipe RH ?", "Non. Il travaille avec elle et avec les managers. L'entreprise garde la main sur ses décisions ; le RPO apporte de la capacité, de la méthode et un regard externe."),
-        ("Comment est facturé le RPO Impact ?", "Par un forfait global construit autour des objectifs : un socle d'immersion, de cadrage, de structuration et de pilotage, une part par recrutement signé et une part liée aux impacts et à l'ancrage. Le RPO Impact ne facture pas des jours de recrutement."),
         ("Quels profils tech peut-on recruter en RPO ?", "Développeurs backend, frontend, fullstack et mobile, DevOps, profils sécurité (RSSI, Head of Security), data (Analytics Engineer), Product Owners et Product Managers, Engineering Managers."),
     ],
-    ("Un RPO qui laisse une capacité durable ?", "Décrivez votre contexte en quelques lignes : le premier échange sert à définir ensemble les objectifs.", "Parler d'un RPO Impact", "/contact.html?besoin=recrutement"),
+    ("Un recrutement qui sert la stratégie ?", "Décrivez votre contexte en quelques lignes : le premier échange sert à définir ensemble les objectifs.", "Parler de votre besoin", "/contact.html?besoin=recrutement"),
 )
 
 # ---------------------------------------------------------------- 2. Startups / scale-ups
@@ -111,7 +110,7 @@ STARTUP = guide(
         ("Combien de temps faut-il pour recruter un développeur senior ?", "Cela dépend du profil, du marché et de la qualité du process. Les leviers les plus efficaces : un besoin clair dès le départ, peu d'étapes, des retours rapides aux candidats et une décision sur des critères partagés."),
         ("Faut-il une annonce pour recruter des profils tech ?", "Oui, à condition qu'elle soit transparente : contexte, enjeux techniques, rémunération, équipe. Elle complète la chasse directe, qui reste indispensable pour les profils rares."),
         ("Où intervient BUILD RH ?", "BUILD RH est basé à Paris et accompagne des startups, scale-ups et entreprises tech."),
-        ("Mission ponctuelle ou dispositif plus large ?", "Pour plusieurs recrutements et un process à renforcer, le RPO Impact combine immersion, delivery, build et ancrage, avec un forfait construit autour des objectifs."),
+        ("Mission ponctuelle ou dispositif plus large ?", "Pour plusieurs recrutements et un process à renforcer, la méthode BUILD RH part de la stratégie et des rôles critiques, puis va jusqu'au recrutement et à l'ancrage des pratiques."),
     ],
     ("Un recrutement tech à lancer ?", "Quelques lignes suffisent pour démarrer : le contexte, les postes, le calendrier.", "Parler d'un recrutement", "/contact.html?besoin=recrutement"),
 )
@@ -136,7 +135,7 @@ NEURO = guide(
     <li><strong>La possibilité de demander un aménagement</strong>, sans avoir à se justifier.</li>
     <li><strong>Des retours écrits et précis</strong>, plutôt que des impressions générales.</li>
   </ul>
-  <p>Ces pratiques ne profitent pas qu'aux personnes neuroatypiques&nbsp;: elles rendent le recrutement plus juste et plus fiable pour tout le monde. Ce sont aussi celles que le <a href="/build-rh.html">RPO Impact</a> met en place dans sa dimension Build.</p>"""),
+  <p>Ces pratiques ne profitent pas qu'aux personnes neuroatypiques&nbsp;: elles rendent le recrutement plus juste et plus fiable pour tout le monde. Ce sont aussi celles que la <a href="/build-rh.html">méthode BUILD RH</a> met en place lorsqu'elle clarifie les rôles et les critères de décision.</p>"""),
         ("Pour aller plus loin", """<ul class="checklist">
     <li>La chaîne YouTube <a href="https://www.youtube.com/@TDArHH" rel="noopener">TDArH</a>&nbsp;: décryptages concrets et conseils pratiques pour les recruteurs et les managers.</li>
     <li>Sur le blog Prompt Humain&nbsp;: <a href="https://prompt-humain.ghost.io/je-ne-suis-pas-desorganisee-mon-cerveau-ne-fonctionne-pas-en-ligne-droite/" rel="noopener">«&nbsp;Je ne suis pas désorganisée&nbsp;: mon cerveau ne fonctionne pas en ligne droite&nbsp;»</a> et <a href="https://prompt-humain.ghost.io/quand-voir-les-problemes-devient-un-probleme-au-travail/" rel="noopener">«&nbsp;Quand voir les problèmes devient un problème au travail&nbsp;»</a>.</li>

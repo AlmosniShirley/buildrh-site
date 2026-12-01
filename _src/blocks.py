@@ -5,7 +5,7 @@ CASES = [
     dict(name="Sunday", logo="sunday.png", w=0, big="18", unit="recrutements<br>en 3 mois",
          ctx="Scale-up.",
          need="Recruter en parallèle des développeurs seniors et plusieurs rôles clés, sur un calendrier serré.",
-         inter="Mission RPO de 3 mois (septembre à décembre 2025)&nbsp;: sourcing, entretiens et closing.",
+         inter="Mission RPO de 3 mois (septembre à décembre 2025)&nbsp;: sourcing, 176 entretiens menés et closing.",
          res="11 backend et fullstack seniors, 1 PM, 1 ITSM technical specialist, 1 IT automation &amp; IA specialist, 1 Head of Security, 1 Staff Mobile, 1 Analytics Engineer, 1 Engineering Manager."),
     dict(name="Pix", logo="pix.svg", big="21", unit="recrutements<br>tous profils",
          ctx="Scalabilité de la plateforme, avec le passage à 9 millions d'utilisateurs.",
@@ -78,11 +78,11 @@ FORFAIT = """<div class="forfait">
 </div>"""
 
 RPO_STEPS = """<ol class="method steps-linked">
-  <li><span class="step-tags"><span class="tag tag-neutral">Au démarrage</span></span><strong>Cadrer ensemble</strong><p>Objectifs, impacts attendus, périmètre, indicateurs de suivi et forfait sont définis avant de commencer.</p></li>
-  <li><span class="step-tags"><span class="tag tag-build">Immersion</span></span><strong>Comprendre</strong><p>Le contexte, les équipes et ce qu'il faut réussir sur chaque poste.</p></li>
-  <li><span class="step-tags"><span class="tag tag-build">Delivery</span><span class="tag tag-build">Build</span></span><strong>Recruter et renforcer, en parallèle</strong><p>Les recrutements avancent pendant que le process se renforce.</p></li>
+  <li><span class="step-tags"><span class="tag tag-neutral">Au démarrage</span></span><strong>Cadrer ensemble</strong><p>Le problème à résoudre, les objectifs, le périmètre et les indicateurs de suivi sont définis avant de commencer.</p></li>
+  <li><span class="step-tags"><span class="tag tag-build">Stratégie</span><span class="tag tag-build">Capacités</span></span><strong>Comprendre et prioriser</strong><p>Les enjeux de l'organisation, puis les rôles et les compétences critiques à construire.</p></li>
+  <li><span class="step-tags"><span class="tag tag-build">Rôles</span><span class="tag tag-build">Recrutement</span></span><strong>Clarifier et recruter</strong><p>Chaque rôle est clarifié, puis les recrutements avancent sur des critères partagés.</p></li>
   <li><span class="step-tags"><span class="tag tag-neutral">Points de suivi</span></span><strong>Mesurer et ajuster</strong><p>Les indicateurs définis ensemble sont suivis&nbsp;; le périmètre est réajusté si le contexte évolue.</p></li>
-  <li class="step-key"><span class="step-tags"><span class="tag tag-build">Ancrage</span></span><strong>Transmettre et faire le bilan</strong><p>Outils et pratiques transmis, puis bilan d'impact partagé.</p></li>
+  <li class="step-key"><span class="step-tags"><span class="tag tag-build">Ancrage</span></span><strong>Transmettre</strong><p>Outils et pratiques transmis aux managers, puis bilan partagé.</p></li>
 </ol>"""
 
 PARCOURS = """<div class="grid grid-3">
@@ -180,9 +180,9 @@ def person_shirley(short=True):
   <div>
     <h3>Shirley Almosni Chiche</h3>
     <span class="role">Fondatrice de BUILD RH · co-fondatrice de CAP Bascule</span>
-    <p>Recruteuse tech depuis 15 ans, j'interviens auprès de startups et de scale-ups, dans des contextes où il faut délivrer vite sans baisser le niveau.</p>
+    <p>Consultante en stratégie des talents et transformation du travail, après 15 ans en recrutement et conseil RH. J'aide dirigeants, DRH et managers à transformer leurs enjeux de croissance en décisions talent concrètes.</p>
     <ul>
-      <li>Stratégie, process, relation et exécution&nbsp;: je travaille sur les quatre à la fois.</li>
+      <li>Clarifier les rôles, objectiver les décisions, accompagner les managers&nbsp;: le recrutement reste ma preuve de terrain.</li>
       <li>Autrice de trois livres sur le recrutement IT, intervenante en conférences tech.</li>
       <li>L'IA fait partie de mes outils de sourcing et de matching&nbsp;: un levier pour gagner du temps, jamais un substitut au jugement.</li>
     </ul>
@@ -249,7 +249,7 @@ EXAMPLE = """<div class="example" id="exemple">
 </div>"""
 
 
-# ---------------- RPO Impact ----------------
+# ---------------- (ancien RPO Impact, non affiché) ----------------
 SIGNATURE = "Un dispositif de recrutement en immersion, orienté résultats et conçu pour laisser une capacité durable."
 
 def _dim(n, verb, name, promise, intro, items, extra="", key=False, lead_in=""):
@@ -293,7 +293,7 @@ DIMENSIONS = '<div class="dims">\n' + "\n".join([
        extra='<p class="dim-capacity"><strong>Une capacité qui reste.</strong> Votre équipe dispose d\'un process, d\'outils et de critères de décision qu\'elle peut continuer à utiliser.</p>', key=True),
 ]) + "\n</div>"
 
-FLOW = """<ol class="flow" aria-label="Le fil conducteur du RPO Impact">
+FLOW = """<ol class="flow" aria-label="Le fil conducteur de la méthode">
   <li>Comprendre</li><li>Recruter</li><li>Décider</li><li>Transmettre</li>
 </ol>"""
 
@@ -319,13 +319,6 @@ DIMENSIONS_SHORT = """<div class="dims dims-short">
   <div class="card dim dim-key"><div class="dim-top"><span class="dim-num">04</span></div><h3>Ancrage</h3><p>Ce qui reste après la mission&nbsp;: une capacité durable à recruter.</p></div>
 </div>"""
 
-CHANGE = """<div class="change">
-  <div class="change-item"><span class="dim-num">01</span><strong>Recrutements réalisés</strong><p>Les postes prioritaires sont pourvus, au niveau d'exigence défini ensemble.</p></div>
-  <div class="change-item"><span class="dim-num">02</span><strong>Managers moins sollicités</strong><p>Ils interviennent là où leur regard compte, plutôt qu'à chaque étape.</p></div>
-  <div class="change-item"><span class="dim-num">03</span><strong>Process réutilisable par l'équipe</strong><p>Outils, pratiques et rituels restent en place après la mission.</p></div>
-</div>
-<p class="note">Selon les objectifs définis ensemble, l'impact peut aussi porter sur la vitesse d'avancement des processus, la qualité du pipe candidat, la qualité des décisions d'entretien ou l'autonomie de l'équipe.</p>"""
-
 BILAN = """<div class="bilan" id="bilan">
   <div class="bilan-main">
     <span class="kicker">Fin de mission</span>
@@ -340,4 +333,42 @@ BILAN = """<div class="bilan" id="bilan">
     <li>Les indicateurs observés</li>
     <li>Les prochaines recommandations</li>
   </ul>
+</div>"""
+
+# ---------------- La méthode BUILD RH : de la stratégie au recrutement ----------------
+METHOD_SIGNATURE = "Partir de ce que l'organisation doit réussir, puis descendre jusqu'au recrutement&nbsp;: chaque décision talent sert l'exécution de la stratégie."
+
+METHODE = '<div class="dims">\n' + "\n".join([
+  _dim("01", "", "Stratégie", "Partir de ce que l'organisation doit réussir.",
+       "Tout commence par une immersion auprès des dirigeants, des DRH et des managers, au sein de vos équipes.",
+       ["Les priorités business et la feuille de route", "L'organisation actuelle et ses points de friction", "La culture et la façon dont les décisions se prennent réellement", "Ce qui freine l'exécution aujourd'hui"]),
+  _dim("02", "", "Capacités", "Identifier les capacités à construire, et dans quel ordre.",
+       "Avant de se demander qui recruter, on se demande de quelles capacités l'organisation a besoin.",
+       ["Les rôles critiques pour exécuter la stratégie", "Les compétences présentes et celles qui manquent", "Talent review et points de vigilance", "Les arbitrages&nbsp;: recruter, faire évoluer ou réorganiser", "Une feuille de route priorisée à 90 jours"]),
+  _dim("03", "", "Rôles", "Clarifier chaque rôle avant de chercher.",
+       "Chaque rôle prioritaire est clarifié avec les managers concernés.",
+       ["La mission réelle du poste", "Les résultats attendus à 6 ou 12 mois", "Les critères indispensables", "Les signaux qui permettront de reconnaître le bon profil", "Des critères de décision partagés et des rituels de calibration"],
+       lead_in="La scorecard du rôle permet de préciser&nbsp;:"),
+  _dim("04", "", "Recrutement", "Faire entrer les bonnes personnes.",
+       "Les recrutements avancent avec un sourcing augmenté par l'IA et un suivi humain à chaque étape.",
+       ["Sourcing et chasse ciblés", "Entretiens structurés et qualification", "Coordination avec les managers", "Décisions sur des critères observables", "Suivi candidat et closing"],
+       extra='<p class="dim-note">L\'IA accélère la recherche et l\'analyse. Les décisions restent humaines.</p>'),
+  _dim("05", "", "Ancrage", "Ce qui reste après l'intervention.",
+       "Votre organisation conserve une capacité durable à décider et à recruter.",
+       ["Prise de poste et suivi des décisions", "Scorecards, rituels et documentation réutilisables", "Autonomie progressive des managers", "Bilan partagé et recommandations pour la suite"],
+       extra='<p class="dim-capacity"><strong>Une capacité qui reste.</strong> Vos équipes disposent de rôles clarifiés, de critères de décision et d\'un process qu\'elles peuvent continuer à utiliser.</p>', key=True),
+]) + "\n</div>"
+
+METHODE_SHORT = """<div class="dims dims-short dims-5">
+  <div class="card dim"><div class="dim-top"><span class="dim-num">01</span></div><h3>Stratégie</h3><p>Partir de ce que l'organisation doit réussir&nbsp;: priorités, organisation, blocages.</p></div>
+  <div class="card dim"><div class="dim-top"><span class="dim-num">02</span></div><h3>Capacités</h3><p>Identifier les rôles et les compétences critiques, et dans quel ordre les construire.</p></div>
+  <div class="card dim"><div class="dim-top"><span class="dim-num">03</span></div><h3>Rôles</h3><p>Clarifier chaque rôle avant de chercher&nbsp;: scorecards, critères partagés.</p></div>
+  <div class="card dim"><div class="dim-top"><span class="dim-num">04</span></div><h3>Recrutement</h3><p>Faire entrer les bonnes personnes, avec un sourcing augmenté par l'IA.</p></div>
+  <div class="card dim dim-key"><div class="dim-top"><span class="dim-num">05</span></div><h3>Ancrage</h3><p>Ce qui reste&nbsp;: des managers autonomes et des décisions mieux prises.</p></div>
+</div>"""
+
+CHANGE = """<div class="change">
+  <div class="change-item"><span class="dim-num">01</span><strong>Des rôles critiques clarifiés</strong><p>Chacun sait quelles capacités l'organisation doit construire, et dans quel ordre.</p></div>
+  <div class="change-item"><span class="dim-num">02</span><strong>Les bonnes personnes recrutées</strong><p>Les postes prioritaires sont pourvus, au niveau d'exigence défini ensemble.</p></div>
+  <div class="change-item"><span class="dim-num">03</span><strong>Des décisions mieux prises</strong><p>Critères partagés, managers autonomes, pratiques qui restent en place.</p></div>
 </div>"""

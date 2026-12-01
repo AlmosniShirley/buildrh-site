@@ -19,18 +19,18 @@ ORG = {
     "logo": SITE + "/assets/logo/buildrh-logo-couleur.png",
     "sameAs": [SHIRLEY_LI, "https://www.youtube.com/@TDArHH", "https://prompt-humain.ghost.io/", "https://github.com/AlmosniShirley", CAP_SITE],
     "email": "shirley.chiche@buildrh.co",
-    "description": "Recrutement tech (RPO Impact, structuration du process) et accompagnement des transitions professionnelles sensibles avec CAP Bascule.",
+    "description": "Conseil en stratégie des talents et transformation du travail : de la stratégie au recrutement (rôles critiques, décisions RH objectivées, recrutement) et accompagnement des transitions professionnelles sensibles (CAP Bascule).",
     "areaServed": {"@type": "Country", "name": "France"},
     "address": {"@type": "PostalAddress", "addressLocality": "Paris", "addressCountry": "FR"},
     "inLanguage": "fr",
-    "founder": {"@type": "Person", "name": "Shirley Almosni Chiche", "jobTitle": "Recruteuse tech, fondatrice de BUILD RH",
+    "founder": {"@type": "Person", "name": "Shirley Almosni Chiche", "jobTitle": "Consultante en stratégie des talents et transformation du travail, fondatrice de BUILD RH",
                 "sameAs": [SHIRLEY_LI, "https://github.com/AlmosniShirley", "https://prompt-humain.ghost.io/"]},
-    "knowsAbout": ["Recrutement tech", "RPO", "Process de recrutement", "Transitions professionnelles"],
+    "knowsAbout": ["Stratégie des talents", "Transformation du travail", "Performance managériale", "Clarification des rôles", "Talent review", "Recrutement tech", "RPO", "Process de recrutement", "Transitions professionnelles", "IA et travail"],
     "hasOfferCatalog": {
         "@type": "OfferCatalog", "name": "Offres BUILD RH",
         "itemListElement": [
-            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "BUILD RH — RPO Impact", "serviceType": "Recruitment Process Outsourcing",
-             "description": "Un dispositif de recrutement en immersion, orienté résultats et conçu pour laisser une capacité durable : immersion, delivery, build et ancrage, avec un forfait global construit autour des objectifs."}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "BUILD RH — De la stratégie au recrutement", "serviceType": "Conseil en stratégie des talents et recrutement",
+             "description": "Une méthode en cinq temps : Stratégie, Capacités, Rôles, Recrutement et Ancrage. Partir de ce que l'organisation doit réussir, puis descendre jusqu'au recrutement."}},
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "CAP Bascule", "serviceType": "Accompagnement des transitions professionnelles",
              "description": "Accompagnement externe et confidentiel, financé par l'entreprise : CAP Clarifier, CAP Traverser, CAP Rebond."}},
         ],
@@ -54,7 +54,7 @@ def cta_band(title, text, primary, secondary=None, cap=False):
   </div>
 </section>"""
 
-CTA_BUILD = '<a class="btn btn-build" href="/contact.html?besoin=recrutement">Parler d\'un recrutement ou d\'un besoin de structuration <span class="arrow" aria-hidden="true">→</span></a>'
+CTA_BUILD = '<a class="btn btn-build" href="/contact.html?besoin=recrutement">Parler d\'un enjeu de talents ou de recrutement <span class="arrow" aria-hidden="true">→</span></a>'
 CTA_CAP = '<a class="btn btn-cap" href="/contact.html?besoin=situation">Parler d\'une situation sensible <span class="arrow" aria-hidden="true">→</span></a>'
 
 # =====================================================================
@@ -66,16 +66,16 @@ index_body = f"""<main id="main">
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Recrutement tech &amp; transitions professionnelles</span>
-      <h1>Sécuriser les moments où une équipe tech gagne ou perd de la vitesse.</h1>
-      <p class="lead">J'aide les startups, scale-ups et entreprises tech à faire entrer les bonnes personnes, puis à traiter les situations où une relation de travail ne tient plus comme prévu.</p>
+      <span class="eyebrow">Stratégie des talents &amp; transformation du travail</span>
+      <h1>Sécuriser les moments où une équipe gagne ou perd de la vitesse.</h1>
+      <p class="lead">J'aide les dirigeants, DRH et managers à transformer leurs enjeux de croissance, d'organisation et de performance en décisions talent concrètes&nbsp;: clarifier les rôles, faire entrer les bonnes personnes, objectiver les décisions et traiter les situations où une relation de travail ne tient plus comme prévu.</p>
       <div class="cta-row">
         <a class="btn btn-build" href="/build-rh.html">Recruter sans ralentir <span class="arrow" aria-hidden="true">→</span></a>
         <a class="btn btn-cap" href="/cap-bascule.html">Gérer une situation sensible <span class="arrow" aria-hidden="true">→</span></a>
       </div>
-      <p class="secondary"><a class="link-arrow" href="#cas-clients">Voir les cas clients <span aria-hidden="true">↓</span></a></p>
+      <p class="secondary"><a class="link-arrow" href="#strategie-talents">Stratégie des talents <span aria-hidden="true">↓</span></a> · <a class="link-arrow" href="#cas-clients">Voir les cas clients <span aria-hidden="true">↓</span></a></p>
     </div>
-    <aside class="trajectory" aria-label="Où interviennent le RPO Impact et CAP Bascule">
+    <aside class="trajectory" aria-label="Où interviennent BUILD RH et CAP Bascule">
       <span class="kicker">La vie d'une relation de travail</span>
       <ol class="traj-list">
         <li class="build"><span class="step">Un besoin s'ouvre</span><span class="who">Poste à créer, équipe à construire</span></li>
@@ -84,8 +84,28 @@ index_body = f"""<main id="main">
         <li class="cap pivot"><span class="step">La relation bascule</span><span class="who">Doute, tension, période d'essai incertaine</span></li>
         <li class="cap"><span class="step">Décider et traverser</span><span class="who">Rester, ajuster, partir ou rebondir</span></li>
       </ol>
-      <div class="traj-legend"><span class="tag tag-build">RPO Impact · l'entrée</span><span class="tag tag-cap">CAP Bascule · le maintien et la sortie</span></div>
+      <div class="traj-legend"><span class="tag tag-build">BUILD RH · l'entrée</span><span class="tag tag-cap">CAP Bascule · le maintien et la sortie</span></div>
     </aside>
+  </div>
+</section>
+
+<!-- 0. STRATÉGIE DES TALENTS -->
+<section class="section" id="strategie-talents" aria-labelledby="strat-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Stratégie des talents</span>
+      <h2 id="strat-title">Les organisations ne manquent pas seulement de candidats.</h2>
+      <p class="lead">Elles manquent souvent de clarté sur les rôles critiques, les compétences réellement nécessaires et les décisions à prendre pour exécuter leur stratégie. J'aide les dirigeants, DRH et managers à sécuriser ces moments de tension.</p>
+    </div>
+    <div class="grid grid-4">
+      <div class="card"><h3>Clarifier les rôles</h3><p>Les rôles critiques, les attentes de contribution et les compétences réellement nécessaires.</p></div>
+      <div class="card"><h3>Objectiver les décisions</h3><p>Des critères partagés, des scorecards et des rituels de calibration, pour décider sur des faits.</p></div>
+      <div class="card"><h3>Relier RH et business</h3><p>Des priorités talent alignées sur les besoins de croissance et de transformation.</p></div>
+      <div class="card"><h3>Accompagner les managers</h3><p>Dans les situations de recrutement, de performance et d'évolution des compétences.</p></div>
+    </div>
+    <blockquote class="pull-quote">Le recrutement n'est pas une fonction support isolée. C'est un levier de capacité d'exécution. La bonne question n'est pas seulement «&nbsp;qui pouvons-nous recruter&nbsp;?&nbsp;», mais «&nbsp;quelles capacités l'organisation doit-elle construire, dans quel ordre et avec quel niveau de preuve&nbsp;?&nbsp;»</blockquote>
+    <div class="note"><strong>Un point d'entrée&nbsp;: le diagnostic talents.</strong> Pour dirigeants et DRH&nbsp;: rôles critiques, talent review, points de friction et feuille de route à 90 jours. <a class="link-arrow build" href="/contact.html?besoin=recrutement">En parler</a></div>
+    <p class="muted mt-m">Deux dispositifs concrets prolongent ce travail&nbsp;: la <a class="link-arrow build" href="/build-rh.html">méthode BUILD RH</a>, de la stratégie jusqu'au recrutement, et <strong>CAP Bascule</strong> quand une relation de travail ne tient plus comme prévu.</p>
   </div>
 </section>
 
@@ -98,11 +118,11 @@ index_body = f"""<main id="main">
     </div>
     <div class="grid grid-2">
       <article class="card moment build">
-        <span class="tag tag-build">RPO Impact</span>
+        <span class="tag tag-build">BUILD RH</span>
         <h3>Faire entrer les bonnes personnes</h3>
         <p>Votre équipe doit grandir, mais vous ne voulez ni ralentir la roadmap ni baisser la barre sur les profils recrutés.</p>
-        <p class="when">Recrutements tech et stratégiques · immersion, delivery, build, ancrage</p>
-        <div class="card-foot"><a class="btn btn-build" href="/build-rh.html">Découvrir le RPO Impact <span class="arrow" aria-hidden="true">→</span></a></div>
+        <p class="when">De la stratégie au recrutement · rôles critiques, profils tech et stratégiques</p>
+        <div class="card-foot"><a class="btn btn-build" href="/build-rh.html">Découvrir la méthode <span class="arrow" aria-hidden="true">→</span></a></div>
       </article>
       <article class="card moment cap">
         <span class="tag tag-cap">CAP Bascule</span>
@@ -121,7 +141,7 @@ index_body = f"""<main id="main">
     <div class="section-head">
       <span class="kicker">Le coût de l'inaction</span>
       <h2 id="cout-title">Ce qu'on laisse en attente finit par coûter de la vitesse.</h2>
-      <p class="lead">Ces coûts, toutes les équipes tech les connaissent. Ils sont simplement rarement regardés ensemble.</p>
+      <p class="lead">Ces coûts, toutes les organisations en croissance les connaissent. Ils sont simplement rarement regardés ensemble.</p>
     </div>
     <div class="costs">
       <div class="cost"><span class="num">01</span><h3>Un poste vacant</h3><p>La roadmap attend. Les autres absorbent la charge, les arbitrages se repoussent.</p></div>
@@ -136,15 +156,13 @@ index_body = f"""<main id="main">
 <section class="section alt" id="build-rh" aria-labelledby="build-title">
   <div class="wrap">
     <div class="section-head">
-      <span class="kicker">BUILD RH · la stratégie à l'entrée</span>
-      <h2 id="build-title">Faire entrer les bonnes personnes, vite et sans rogner sur la qualité.</h2>
-      <p class="lead">Pour les startups, scale-ups et entreprises tech qui recrutent des profils techniques ou stratégiques, et qui veulent alléger la charge de leurs managers sans baisser leur niveau d'exigence.</p>
+      <span class="kicker">BUILD RH · la méthode</span>
+      <h2 id="build-title">De la stratégie au recrutement.</h2>
+      <p class="lead">Pour les dirigeants, DRH et managers d'organisations en croissance ou en transformation&nbsp;: une vision stratégique en amont, dans l'organisation, jusqu'à l'entrée des bonnes personnes.</p>
     </div>
-    <h3 class="compare-title mt-0">RPO Impact&nbsp;: recruter maintenant, renforcer durablement</h3>
-    <p class="muted" style="max-width:70ch;margin-top:-6px">{SIGNATURE}</p>
-    {DIMENSIONS_SHORT}
-    <p class="note">Un forfait global construit autour de trois éléments&nbsp;: le dispositif mis en place, les recrutements réalisés, les impacts et l'ancrage obtenus. <a class="link-arrow build" href="/build-rh.html#forfait">Comment le forfait est construit</a> · <a class="link-arrow build" href="/build-rh.html#exemple">Voir l'exemple</a></p>
-    <div class="section-foot cta-row">{CTA_BUILD}<a class="link-arrow" href="/build-rh.html">Découvrir le RPO Impact</a></div>
+    <p class="muted" style="max-width:70ch;margin-top:-6px">{METHOD_SIGNATURE}</p>
+    {METHODE_SHORT}
+    <div class="section-foot cta-row">{CTA_BUILD}<a class="link-arrow" href="/build-rh.html">Découvrir la méthode</a></div>
   </div>
 </section>
 
@@ -172,12 +190,12 @@ index_body = f"""<main id="main">
     <p class="lead mt-m">Les deux offres restent distinctes&nbsp;: vous choisissez la porte d'entrée qui correspond à votre situation. Mais elles se répondent.</p>
     <div class="bridges">
       <div class="bridge">
-        <div class="route"><span class="tag tag-build">RPO Impact</span><span class="to" aria-hidden="true">→</span><span class="sr-only">mène vers</span><span class="tag tag-cap">CAP Bascule</span></div>
+        <div class="route"><span class="tag tag-build">BUILD RH</span><span class="to" aria-hidden="true">→</span><span class="sr-only">mène vers</span><span class="tag tag-cap">CAP Bascule</span></div>
         <p><strong>Quand une prise de poste ne fonctionne pas.</strong> Si un recrutement ou une relation de travail se dégrade, CAP Bascule donne un cadre pour clarifier la situation plutôt que de la laisser s'enliser.</p>
       </div>
       <div class="bridge">
-        <div class="route"><span class="tag tag-cap">CAP Bascule</span><span class="to" aria-hidden="true">→</span><span class="sr-only">mène vers</span><span class="tag tag-build">RPO Impact</span></div>
-        <p><strong>Quand un poste doit être remplacé.</strong> Le RPO Impact reprend le recrutement avec les enseignements de la situation précédente&nbsp;: ce qui était promis, ce qui manquait, ce qu'il faut vérifier autrement. Toujours dans le respect du cadre de confidentialité convenu.</p>
+        <div class="route"><span class="tag tag-cap">CAP Bascule</span><span class="to" aria-hidden="true">→</span><span class="sr-only">mène vers</span><span class="tag tag-build">BUILD RH</span></div>
+        <p><strong>Quand un poste doit être remplacé.</strong> BUILD RH reprend le recrutement avec les enseignements de la situation précédente&nbsp;: ce qui était promis, ce qui manquait, ce qu'il faut vérifier autrement. Toujours dans le respect du cadre de confidentialité convenu.</p>
       </div>
     </div>
   </div>
@@ -202,7 +220,7 @@ index_body = f"""<main id="main">
     <div class="section-head">
       <span class="kicker">Méthode</span>
       <h2 id="methode-title">Comment ça marche</h2>
-      <p class="lead">Avant toute exécution, nous définissons ensemble le problème à résoudre, les objectifs et les impacts attendus. Le forfait vient ensuite.</p>
+      <p class="lead">Avant toute exécution, nous définissons ensemble le problème à résoudre, les objectifs et les impacts attendus.</p>
     </div>
     {RPO_STEPS}
     <div class="method-cap">{METHOD.split('<div class="method-cap">')[1]}
@@ -288,108 +306,92 @@ index_body = f"""<main id="main">
 build_body = f"""<main id="main">
 <section class="page-hero">
   <div class="wrap">
-    <span class="eyebrow">BUILD RH · RPO Impact</span>
-    <h1>RPO Impact&nbsp;: <em>recruter maintenant, renforcer durablement.</em></h1>
-    <p class="lead">{SIGNATURE}</p>
-    <div class="cta-row">{CTA_BUILD}<a class="link-arrow build" href="#forfait">Comment le forfait est construit <span aria-hidden="true">↓</span></a></div>
+    <span class="eyebrow">BUILD RH · La méthode</span>
+    <h1>De la stratégie au recrutement&nbsp;: <em>une méthode en cinq temps.</em></h1>
+    <p class="lead">{METHOD_SIGNATURE}</p>
+    <div class="cta-row">{CTA_BUILD}<a class="link-arrow build" href="#methode-detail">Voir la méthode <span aria-hidden="true">↓</span></a></div>
     <aside class="tldr" aria-label="En bref">
       <span class="kicker">En bref</span>
       <ul>
-        <li>Un dispositif de recrutement en immersion&nbsp;: les recrutements avancent pendant que votre process se renforce.</li>
-        <li>Quatre dimensions&nbsp;: Immersion, Delivery, Build et Ancrage.</li>
-        <li>Un forfait global construit autour de vos objectifs&nbsp;: un socle, les recrutements signés, les impacts et l'ancrage obtenus.</li>
+        <li>On part de la stratégie et de l'organisation, pas d'une fiche de poste.</li>
+        <li>Cinq temps&nbsp;: Stratégie, Capacités, Rôles, Recrutement et Ancrage.</li>
+        <li>Les recrutements avancent pendant que les rôles, les critères et les décisions se clarifient.</li>
       </ul>
     </aside>
   </div>
 </section>
 
-<!-- 1. CE QU'EST LE RPO IMPACT -->
 <section class="section" aria-labelledby="quoi-title">
   <div class="wrap two-col">
     <div>
-      <span class="kicker">L'offre</span>
-      <h2 id="quoi-title" style="font-size:clamp(1.8rem,3.6vw,2.5rem)">Recruter maintenant, sans simplement ajouter une ressource.</h2>
-      <p class="lead mt-s">Vous avez besoin de recruter maintenant, mais vous ne voulez pas simplement ajouter une ressource pendant quelques mois.</p>
+      <span class="kicker">L'approche</span>
+      <h2 id="quoi-title" style="font-size:clamp(1.8rem,3.6vw,2.5rem)">La bonne question n'est pas seulement «&nbsp;qui recruter&nbsp;?&nbsp;»</h2>
+      <p class="lead mt-s">C'est «&nbsp;quelles capacités l'organisation doit-elle construire, dans quel ordre et avec quel niveau de preuve&nbsp;?&nbsp;»</p>
     </div>
     <div>
-      <p class="mt-0"><strong>RPO Impact combine&nbsp;:</strong></p>
+      <p class="mt-0"><strong>La méthode relie&nbsp;:</strong></p>
       <ul class="checklist">
-        <li>l'<strong>immersion</strong> dans votre environnement et vos équipes&nbsp;;</li>
-        <li>le <strong>delivery</strong> des recrutements prioritaires&nbsp;;</li>
-        <li>le <strong>build</strong> d'un process plus solide&nbsp;;</li>
+        <li>la <strong>stratégie</strong> et les priorités de l'organisation&nbsp;;</li>
+        <li>les <strong>capacités</strong> et les rôles critiques à construire&nbsp;;</li>
+        <li>la <strong>clarification des rôles</strong> et des critères de décision&nbsp;;</li>
+        <li>le <strong>recrutement</strong> des bonnes personnes&nbsp;;</li>
         <li>l'<strong>ancrage</strong> des pratiques auprès de vos managers.</li>
       </ul>
-      <p class="mt-s"><strong>Les recrutements avancent pendant que votre dispositif se renforce.</strong></p>
     </div>
   </div>
   <div class="wrap">
-    <blockquote class="pull-quote">Vous ne financez pas des jours de recrutement. Vous financez une capacité à recruter, qui produit des résultats et laisse quelque chose derrière elle.</blockquote>
+    <blockquote class="pull-quote">Le recrutement n'est pas une fonction support isolée. C'est un levier de capacité d'exécution.</blockquote>
   </div>
 </section>
 
-<!-- 2. LES QUATRE DIMENSIONS -->
-<section class="section alt" id="dimensions" aria-labelledby="dims-title">
+<section class="section alt" id="methode-detail" aria-labelledby="dims-title">
   <div class="wrap">
     <div class="section-head">
       <span class="kicker">Ce que fait Shirley, concrètement</span>
-      <h2 id="dims-title">Immersion, Delivery, Build, Ancrage</h2>
-      <p class="lead">Une méthode de travail en quatre temps&nbsp;: l'immersion dans les équipes, l'exécution des recrutements, l'amélioration du process et la transmission d'une capacité durable à recruter.</p>
+      <h2 id="dims-title">Stratégie, Capacités, Rôles, Recrutement, Ancrage</h2>
+      <p class="lead">Une vision stratégique en amont, dans l'organisation, jusqu'à l'entrée des bonnes personnes.</p>
     </div>
-    {DIMENSIONS}
-    <h3 class="compare-title" id="deroule">Comment se déroule un RPO Impact</h3>
-    <p class="muted" style="max-width:70ch;margin-top:-8px">Les quatre dimensions ci-dessus, dans l'ordre où elles interviennent pendant la mission.</p>
+    {METHODE}
+    <h3 class="compare-title" id="deroule">Comment se déroule l'intervention</h3>
+    <p class="muted" style="max-width:70ch;margin-top:-8px">Les cinq temps ci-dessus, dans l'ordre où ils interviennent.</p>
     {RPO_STEPS}
     {STACK}
   </div>
 </section>
 
-<!-- 3. CE QUI DOIT AVOIR CHANGÉ -->
 <section class="section" id="impact" aria-labelledby="change-title">
   <div class="wrap">
     <div class="section-head">
       <span class="kicker">L'impact</span>
       <h2 id="change-title">Ce qui doit avoir changé à la fin</h2>
-      <p class="lead">Les objectifs sont définis ensemble au démarrage. Trois dimensions comptent dans la plupart des missions&nbsp;:</p>
+      <p class="lead">Les objectifs sont définis ensemble au démarrage. Trois résultats comptent dans la plupart des interventions&nbsp;:</p>
     </div>
     {CHANGE}
-    {BILAN}
   </div>
 </section>
 
-<!-- 4. LE FORFAIT -->
-<section class="section alt" id="forfait" aria-labelledby="forfait-title">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="kicker">Comment le forfait est construit</span>
-      <h2 id="forfait-title">Le forfait découle du dispositif, pas d'un nombre de jours.</h2>
-    </div>
-    {FORFAIT}
-    {EXAMPLE}
-  </div>
-</section>
-
-<section class="section" aria-labelledby="sit-title">
+<section class="section alt" aria-labelledby="sit-title">
   <div class="wrap two-col">
     <div>
       <span class="kicker">Pour qui</span>
       <h2 id="sit-title" style="font-size:clamp(1.8rem,3.6vw,2.5rem)">Vous reconnaissez-vous&nbsp;?</h2>
-      <p class="lead mt-s">Le RPO Impact s'adresse aux équipes pour qui le recrutement est devenu un sujet de vitesse.</p>
+      <p class="lead mt-s">Pour les dirigeants, DRH et managers d'organisations en croissance ou en transformation.</p>
     </div>
     <ul class="checklist">
+      <li>La stratégie évolue, mais les rôles et les compétences ne suivent pas.</li>
+      <li>On ne sait pas clairement quels rôles sont critiques, ni dans quel ordre les pourvoir.</li>
       <li>La roadmap attend des recrutements qui n'avancent pas.</li>
       <li>Les managers passent plus de temps en entretiens qu'avec leur équipe.</li>
-      <li>Des candidats décrochent en cours de process ou refusent au closing.</li>
       <li>Le niveau des recrutements dépend de qui fait passer les entretiens.</li>
-      <li>Une équipe tech doit être construite, parfois from scratch.</li>
-      <li>Des profils rares sont à recruter&nbsp;: sécurité, data, staff, management.</li>
+      <li>Une équipe doit être construite, parfois from scratch, ou des profils rares sont à recruter.</li>
     </ul>
   </div>
 </section>
 
-<section class="section alt" aria-labelledby="bcas-title">
+<section class="section" aria-labelledby="bcas-title">
   <div class="wrap">
     <div class="section-head">
-      <span class="kicker">Preuves</span>
+      <span class="kicker">Preuves de terrain</span>
       <h2 id="bcas-title">Trois missions parmi d'autres</h2>
     </div>
     {cases_grid(["Sunday", "Pix", "DeepReach"])}
@@ -397,21 +399,21 @@ build_body = f"""<main id="main">
   </div>
 </section>
 
-<section class="section" aria-labelledby="bfaq-title">
+<section class="section alt" aria-labelledby="bfaq-title">
   <div class="wrap narrow">
     <div class="section-head"><span class="kicker">Questions fréquentes</span><h2 id="bfaq-title">Avant de se parler</h2></div>
     <div class="faq">
-      <details><summary>Qu'est-ce qui distingue le RPO Impact&nbsp;?</summary><p>Vous ne financez pas des jours de recrutement&nbsp;: vous financez une capacité à recruter. Les recrutements avancent pendant que le process se renforce, et la mission se termine par l'ancrage des pratiques et un bilan d'impact partagé.</p></details>
-      <details><summary>Comment le forfait est-il construit&nbsp;?</summary><p>Nous définissons ensemble le problème à résoudre, les résultats attendus et les impacts souhaités. Le forfait tient compte du contexte de l'entreprise, du nombre et de la criticité des recrutements, du niveau de structuration nécessaire, de l'autonomie des équipes, de la durée et du périmètre de l'intervention.</p></details>
-      <details><summary>L'immersion se fait-elle sur site&nbsp;?</summary><p>Lorsque c'est pertinent, oui. L'objectif est d'être au plus près de vos équipes et de votre environnement de travail pour comprendre comment les décisions se prennent réellement.</p></details>
-      <details><summary>Que contient le bilan d'impact&nbsp;?</summary><p>Les objectifs définis au démarrage, les recrutements réalisés, les améliorations apportées, les outils transmis, les indicateurs observés et les prochaines recommandations.</p></details>
-      <details><summary>Peut-on faire appel à BUILD RH uniquement pour le process&nbsp;?</summary><p>Oui. C'est l'intervention Build&nbsp;: conception, amélioration ou audit du process de recrutement, et accompagnement des managers et des équipes.</p></details>
-      <details><summary>Quels profils recrutez-vous&nbsp;?</summary><p>Des profils tech et produit&nbsp;: développeurs backend, frontend, fullstack et mobile, DevOps, sécurité (RSSI, Head of Security), data (Analytics Engineer), Product Owners et Product Managers, Engineering Managers.</p></details>
+      <details><summary>Faut-il passer par les cinq temps&nbsp;?</summary><p>Non. On peut commencer par la stratégie et les rôles critiques, sans recrutement immédiat, ou entrer directement par un recrutement prioritaire. Le premier échange sert à choisir le bon point de départ.</p></details>
+      <details><summary>Peut-on commencer par un diagnostic&nbsp;?</summary><p>Oui. Le diagnostic talents s'adresse aux dirigeants et DRH&nbsp;: rôles critiques, talent review, points de friction et feuille de route à 90 jours.</p></details>
+      <details><summary>Comment l'intervention est-elle définie&nbsp;?</summary><p>Nous définissons ensemble le problème à résoudre, les résultats attendus, le périmètre, la durée et les indicateurs de suivi, avant tout démarrage.</p></details>
+      <details><summary>L'immersion se fait-elle sur site&nbsp;?</summary><p>Lorsque c'est pertinent, oui. L'objectif est d'être au plus près de vos équipes pour comprendre comment les décisions se prennent réellement.</p></details>
+      <details><summary>Peut-on faire appel à BUILD RH uniquement pour le process de recrutement&nbsp;?</summary><p>Oui&nbsp;: conception, amélioration ou audit du process, et accompagnement des managers et des équipes.</p></details>
+      <details><summary>Quels profils recrutez-vous&nbsp;?</summary><p>Des profils tech, produit et stratégiques&nbsp;: développeurs backend, frontend, fullstack et mobile, DevOps, sécurité (RSSI, Head of Security), data (Analytics Engineer), Product Owners et Product Managers, Engineering Managers.</p></details>
     </div>
   </div>
 </section>
 
-{cta_band("Un recrutement à lancer, un process à remettre d'aplomb&nbsp;?", "Décrivez le contexte en quelques lignes. Le premier échange sert à comprendre le besoin et à définir ensemble les objectifs.", ("Parler d'un recrutement ou d'un besoin de structuration", "/contact.html?besoin=recrutement"))}
+{cta_band("Un rôle à clarifier, un recrutement à lancer&nbsp;?", "Décrivez le contexte en quelques lignes. Le premier échange sert à comprendre l'enjeu et à choisir le bon point de départ.", ("Parler de votre besoin", "/contact.html?besoin=recrutement"))}
 </main>"""
 
 # =====================================================================
@@ -620,8 +622,8 @@ about_body = f"""<main id="main">
 <section class="page-hero">
   <div class="wrap">
     <span class="eyebrow">À propos</span>
-    <h1>Le recrutement tech, <em>vu des deux côtés de la table.</em></h1>
-    <p class="lead">BUILD RH, c'est Shirley Almosni Chiche&nbsp;: 15 ans de recrutement IT, aux côtés des équipes tech comme des candidats. CAP Bascule est co-porté avec Coralie Nohel.</p>
+    <h1>Du recrutement à la stratégie des talents, <em>vu des deux côtés de la table.</em></h1>
+    <p class="lead">BUILD RH, c'est Shirley Almosni Chiche&nbsp;: 15 ans en recrutement et conseil RH, dont 8 ans en indépendante, aux côtés des dirigeants et des managers comme des candidats. CAP Bascule est co-porté avec Coralie Nohel.</p>
   </div>
 </section>
 
@@ -632,19 +634,37 @@ about_body = f"""<main id="main">
         <div class="photo" style="width:168px;height:168px"><img src="/assets/shirley-portrait.jpg" alt="Portrait de Shirley Almosni Chiche" width="400" height="400" decoding="async"></div>
       </div>
       <h2 id="shirley-title" class="mt-m" style="font-size:clamp(1.8rem,3.6vw,2.4rem)">Shirley Almosni Chiche</h2>
-      <p class="muted mt-s">Fondatrice de BUILD RH · co-fondatrice de CAP Bascule · Paris</p>
+      <p class="muted mt-s">Consultante en stratégie des talents &amp; transformation du travail<br>Fondatrice de BUILD RH · co-fondatrice de CAP Bascule · Paris</p>
       <div class="facts">
-        <div><strong>15 ans</strong><span>de recrutement IT</span></div>
+        <div><strong>15 ans</strong><span>en recrutement et conseil RH</span></div>
+        <div><strong>8 ans</strong><span>en indépendante</span></div>
         <div><strong>3 livres</strong><span>sur le recrutement IT</span></div>
       </div>
       <div class="cta-row mt-m"><a class="link-arrow" href="{SHIRLEY_LI}" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a><a class="link-arrow" href="https://github.com/AlmosniShirley" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></div>
     </div>
     <div>
-      <p class="lead mt-0" style="color:var(--ink)">J'interviens auprès de startups et de scale-ups tech, dans des contextes où il faut délivrer vite sans baisser le niveau.</p>
+      <p class="lead mt-0" style="color:var(--ink)">J'aide les dirigeants, DRH et managers à transformer leurs enjeux de croissance, d'organisation et de performance en décisions talent concrètes&nbsp;: clarifier les rôles, identifier les compétences critiques, objectiver les situations et suivre les actions décidées.</p>
+      <p>J'ai accompagné des environnements tech, mais aussi des organisations confrontées à des enjeux plus larges de structuration, d'attractivité et de transformation. Mon expérience du recrutement tech m'a appris à comprendre rapidement des environnements complexes&nbsp;; j'étends aujourd'hui ce savoir-faire à la stratégie des talents, à la performance managériale et à l'évolution du travail à l'ère de l'IA.</p>
       <p>Ma valeur tient dans le fait de travailler à la fois sur la <strong>stratégie</strong> (ce que l'équipe doit devenir), le <strong>process</strong> (comment on recrute), la <strong>relation</strong> (managers, candidats, équipes) et l'<strong>exécution</strong> (sourcing, entretiens, closing).</p>
       <p>Autrice de <em>Les joies du recruteur</em>, <em>Startuffe Nation</em> et <em>The Pragmatic Recruiter</em>, je suis intervenue à BlendWebMix, Sunny Tech, Devoxx et à la Journée de la Tech.</p>
+      <blockquote class="pull-quote" style="font-size:clamp(1.05rem,2vw,1.3rem)">Ma conviction&nbsp;: le recrutement n'est pas une fonction support isolée. C'est un levier de capacité d'exécution.</blockquote>
       <div class="chips mt-m" aria-label="Valeurs"><span class="chip">Empathie</span><span class="chip">Satisfaction</span><span class="chip">Ténacité</span></div>
     </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="parcours-title">
+  <div class="wrap two-col">
+    <div>
+      <span class="kicker">Parcours</span>
+      <h2 id="parcours-title" style="font-size:clamp(1.6rem,3.2vw,2.2rem)">15 ans au plus près des décisions talent</h2>
+      <p class="mt-s muted">Début de carrière&nbsp;: conseil RH et recrutement (SOLIC), commercial (SFR Business Team), category management (Pixmania-PRO), marketing à Montréal, produit (General Motors).</p>
+    </div>
+    <ol class="timeline">
+      <li><div><strong>Fondatrice, BUILD RH</strong><span class="muted" style="display:block;font-size:.9rem">depuis 2018</span><p class="mt-0">Conseil auprès de dirigeants, DRH et managers&nbsp;: cadrage des rôles critiques, évaluation, décision et suivi. Missions RPO, dont Sunday&nbsp;: 18 recrutements et 176 entretiens. Co-porteuse de CAP Bascule.</p></div></li>
+      <li><div><strong>Responsable Recrutement &amp; Communication RH, Carbon IT</strong><span class="muted" style="display:block;font-size:.9rem">2015 – 2018</span><p class="mt-0">Stratégie de recrutement de bout en bout, contribution à la politique salariale, management de l'équipe recrutement, démarche RSE avec la direction, relations écoles et événements.</p></div></li>
+      <li><div><strong>Consultante en recrutement IT, Whymper &amp; Associés puis Skillink</strong><span class="muted" style="display:block;font-size:.9rem">2011 – 2015</span><p class="mt-0">Chasse et conseil pour des cabinets de conseil, banques, assurances et éditeurs, sur le cycle complet.</p></div></li>
+    </ol>
   </div>
 </section>
 
@@ -668,6 +688,7 @@ about_body = f"""<main id="main">
     </div>
     <div>
       <p>J'utilise l'IA pour affiner le sourcing, préparer les entretiens et gagner du temps sur ce qui peut l'être. Le jugement, la relation et la décision restent humains.</p>
+      <p>Je m'intéresse aussi à la façon dont l'IA transforme le contenu des métiers et les pratiques managériales, sans confondre vitesse de production, qualité du jugement et responsabilité de la décision.</p>
       <div class="chips mt-s"><span class="chip">LinkedIn Recruiter</span><span class="chip">Jarvi</span><span class="chip">Claude</span><span class="chip">Dust</span></div>
       <p class="mt-m muted">Communautés dont je fais partie&nbsp;:</p>
       <div class="chips">
@@ -704,7 +725,7 @@ about_body = f"""<main id="main">
   </div>
 </section>
 
-{cta_band("Travaillons ensemble", "Un recrutement à lancer ou une situation à clarifier&nbsp;: choisissez votre porte d'entrée.", ("Parler d'un recrutement", "/contact.html?besoin=recrutement"), ("Parler d'une situation sensible", "/contact.html?besoin=situation"))}
+{cta_band("Travaillons ensemble", "Un rôle à clarifier, un recrutement à lancer ou une situation à démêler&nbsp;: choisissez votre porte d'entrée.", ("Parler d'un recrutement", "/contact.html?besoin=recrutement"), ("Parler d'une situation sensible", "/contact.html?besoin=situation"))}
 </main>"""
 
 # =====================================================================
@@ -715,7 +736,7 @@ contact_body = f"""<main id="main">
   <div class="wrap">
     <span class="eyebrow">Contact</span>
     <h1>Par quoi voulez-vous <em>commencer&nbsp;?</em></h1>
-    <p class="lead">Un recrutement à lancer, un process à structurer ou une situation professionnelle sensible&nbsp;: quelques lignes suffisent pour démarrer.</p>
+    <p class="lead">Un enjeu de talents à clarifier, un recrutement à lancer, un process à structurer ou une situation professionnelle sensible&nbsp;: quelques lignes suffisent pour démarrer.</p>
   </div>
 </section>
 <section class="section">
@@ -730,7 +751,7 @@ contact_body = f"""<main id="main">
     <ol class="method" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
       <li><strong>Une réponse rapide</strong><p>Shirley répond généralement sous 24&nbsp;h pour proposer un premier échange.</p></li>
       <li><strong>Un premier échange</strong><p>Comprendre le contexte, le besoin et l'urgence. Sans engagement.</p></li>
-      <li><strong>Une proposition claire</strong><p>Périmètre, durée, indicateurs et forfait, définis ensemble avant tout démarrage.</p></li>
+      <li><strong>Une proposition claire</strong><p>Périmètre, durée et indicateurs, définis ensemble avant tout démarrage.</p></li>
     </ol>
   </div>
 </section>
@@ -755,30 +776,30 @@ nf_body = """<main id="main">
 </main>"""
 
 PAGES = [
-    ("index", "Recrutement tech &amp; transitions professionnelles | BUILD RH",
-     "BUILD RH aide les startups et scale-ups à recruter les bons profils tech, structurer leur recrutement et traiter les situations professionnelles sensibles avec CAP Bascule.",
+    ("index", "Stratégie des talents, recrutement &amp; transitions professionnelles | BUILD RH",
+     "BUILD RH aide dirigeants, DRH et managers à transformer leurs enjeux de croissance en décisions talent concrètes : de la stratégie au recrutement, et transitions sensibles avec CAP Bascule.",
      index_body, ld(ORG), "", False),
-    ("build-rh", "RPO Impact, recrutement tech en immersion | BUILD RH",
-     "RPO Impact : un dispositif de recrutement en immersion, orienté résultats et conçu pour laisser une capacité durable. Immersion, Delivery, Build et Ancrage, pour un forfait construit autour de vos objectifs.",
-     build_body, crumbs("BUILD RH", "/build-rh.html"), "", False),
+    ("build-rh", "De la stratégie au recrutement : la méthode | BUILD RH",
+     "La méthode BUILD RH en cinq temps : Stratégie, Capacités, Rôles, Recrutement et Ancrage. Une vision stratégique en amont, dans l'organisation, jusqu'au recrutement des bonnes personnes.",
+     build_body, crumbs("La méthode", "/build-rh.html"), "", False),
     ("cap-bascule", "CAP Bascule, transitions professionnelles sensibles | BUILD RH",
      "CAP Bascule : un accompagnement externe et confidentiel, financé par l'entreprise, pour clarifier une situation professionnelle sensible, décider et traverser la transition.",
      cap_body, crumbs("CAP Bascule", "/cap-bascule.html"), "theme-cap", False),
     ("cas-clients", "Cas clients recrutement tech : Sunday, Pix, DeepReach | BUILD RH",
      "Sunday, Pix, DeepReach, Elax Énergie, Ilek, Moments Lab : contexte, besoin, intervention et résultat de six missions de recrutement tech BUILD RH.",
      cases_body, crumbs("Cas clients", "/cas-clients.html"), "", False),
-    ("a-propos", "Shirley Almosni Chiche, recruteuse tech | BUILD RH",
-     "15 ans de recrutement IT auprès de startups et scale-ups. Stratégie, process, relation et exécution. CAP Bascule co-porté avec Coralie Nohel.",
+    ("a-propos", "Shirley Almosni Chiche, stratégie des talents | BUILD RH",
+     "Consultante en stratégie des talents et transformation du travail : 15 ans en recrutement et conseil RH, dont 8 ans en indépendante. CAP Bascule co-porté avec Coralie Nohel.",
      about_body, crumbs("À propos", "/a-propos.html") + ld({"@context": "https://schema.org", "@type": "Person", "name": "Shirley Almosni Chiche",
-        "jobTitle": "Recruteuse tech, fondatrice de BUILD RH", "worksFor": {"@id": SITE + "/#org"}, "image": SITE + "/assets/shirley-portrait.jpg",
+        "jobTitle": "Consultante en stratégie des talents et transformation du travail, fondatrice de BUILD RH", "worksFor": {"@id": SITE + "/#org"}, "image": SITE + "/assets/shirley-portrait.jpg",
         "url": SITE + "/a-propos.html", "address": {"@type": "PostalAddress", "addressLocality": "Paris", "addressCountry": "FR"},
-        "knowsAbout": ["Recrutement tech", "RPO", "Process de recrutement", "Neurodiversité au travail", "IA et recrutement"],
+        "knowsAbout": ["Stratégie des talents", "Performance managériale", "Évolution des compétences", "Recrutement tech", "RPO", "Process de recrutement", "Neurodiversité au travail", "IA et recrutement"],
         "sameAs": [SHIRLEY_LI, "https://github.com/AlmosniShirley", "https://prompt-humain.ghost.io/", "https://www.youtube.com/@TDArHH"]}), "", False),
     ("contact", "Contact : recrutement ou situation sensible | BUILD RH",
      "Un besoin de recrutement, de structuration ou une situation professionnelle sensible ? Décrivez votre contexte en quelques lignes.",
      contact_body, crumbs("Contact", "/contact.html"), "", False),
     ("rpo-recrutement-tech", "RPO recrutement tech : externaliser sans perdre la main | BUILD RH",
-     "Qu'est-ce qu'un RPO (Recruitment Process Outsourcing) ? Différences avec un cabinet, quand l'utiliser, et comment en faire une capacité durable avec le RPO Impact.",
+     "Qu'est-ce qu'un RPO (Recruitment Process Outsourcing) ? Différences avec un cabinet, quand l'utiliser, et comment partir de la stratégie pour en faire une capacité durable.",
      G_RPO, crumbs("Guides", "/rpo-recrutement-tech.html") + ld({"@context": "https://schema.org", "@type": "Article", "headline": "RPO : externaliser le recrutement tech sans perdre la main", "inLanguage": "fr", "dateModified": "2026-11-16", "author": {"@type": "Person", "name": "Shirley Almosni Chiche", "url": SITE + "/a-propos.html"}, "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + "/rpo-recrutement-tech.html"}), "", False),
     ("recrutement-tech-startup", "Recrutement tech en startup et scale-up à Paris | BUILD RH",
      "Recruter des développeurs, profils data et product en startup ou scale-up : ce qui bloque, la méthode qui fonctionne, et des exemples concrets.",

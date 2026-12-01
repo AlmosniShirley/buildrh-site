@@ -923,3 +923,10 @@ body[data-a11y-focus="on"] .site-header { backdrop-filter: none; -webkit-backdro
 .guide-sec p { max-width: 70ch; }
 .guide-sec a:not(.btn):not(.link-arrow) { color: var(--build); }
 .guide .checklist li { padding-top: 10px; padding-bottom: 10px; }
+
+/* Méthode en cinq temps */
+.dims-short.dims-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (max-width: 1100px) { .dims-short.dims-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .dims-short.dims-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .dims-short.dims-5 { grid-template-columns: 1fr; } }
+.dims:not(.dims-short) > .dim:last-child:nth-child(odd) { grid-column: 1 / -1; }
